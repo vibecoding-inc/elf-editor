@@ -1,0 +1,38 @@
+.registers-panel {
+  font-family: "Consolas", "Monaco", "Courier New", monospace;
+  font-size: 12px;
+}
+
+.registers-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.register-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 4px 8px;
+  background-color: var(--bg-tertiary);
+  border-radius: 2px;
+}
+
+.register-name {
+  font-weight: 600;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+}
+
+.register-value {
+  font-family: "Consolas", "Monaco", "Courier New", monospace;
+  color: var(--text-primary);
+}
+
+.registers-note {
+  margin-top: 12px;
+  padding: 8px;
+  font-size: 11px;
+  color: var(--text-secondary);
+  font-style: italic;
+  text-align: center;
+}

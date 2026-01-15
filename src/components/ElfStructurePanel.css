@@ -1,0 +1,87 @@
+.elf-structure-panel {
+  padding: 12px;
+}
+
+.elf-structure-panel h3 {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: var(--text-primary);
+}
+
+.elf-section {
+  margin-bottom: 20px;
+}
+
+.elf-section h4 {
+  font-size: 12px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+}
+
+.elf-info {
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.elf-info div {
+  padding: 2px 0;
+}
+
+.elf-info strong {
+  color: var(--text-secondary);
+  margin-right: 4px;
+}
+
+.elf-list {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.elf-list-item {
+  padding: 8px;
+  background-color: var(--bg-tertiary);
+  border: 1px solid var(--border);
+  border-radius: 2px;
+  cursor: pointer;
+  font-size: 11px;
+}
+
+.elf-list-item:hover {
+  border-color: var(--accent);
+  background-color: var(--bg-primary);
+}
+
+.elf-item-header {
+  margin-bottom: 4px;
+  color: var(--text-primary);
+}
+
+.elf-item-details {
+  color: var(--text-secondary);
+  line-height: 1.4;
+}
+
+.elf-item-details div {
+  font-size: 10px;
+}
+
+.clickable {
+  color: var(--accent);
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+.clickable:hover {
+  color: var(--accent-hover);
+}
+
+.elf-empty {
+  padding: 20px;
+  text-align: center;
+  color: var(--text-secondary);
+  font-size: 12px;
+}
