@@ -1,0 +1,54 @@
+.disassembly-panel {
+  font-family: "Consolas", "Monaco", "Courier New", monospace;
+  font-size: 12px;
+}
+
+.disassembly-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.disassembly-line {
+  display: flex;
+  padding: 4px 8px;
+  cursor: pointer;
+  border-left: 3px solid transparent;
+}
+
+.disassembly-line:hover {
+  background-color: var(--bg-tertiary);
+}
+
+.disassembly-line.current {
+  background-color: var(--selected);
+  border-left-color: var(--accent);
+}
+
+.disasm-address {
+  width: 80px;
+  color: var(--text-secondary);
+  margin-right: 12px;
+}
+
+.disasm-bytes {
+  width: 150px;
+  color: var(--text-secondary);
+  margin-right: 12px;
+  font-size: 11px;
+}
+
+.disasm-mnemonic {
+  flex: 1;
+  color: var(--text-primary);
+}
+
+.disasm-mnemonic.invalid {
+  color: var(--error);
+  font-style: italic;
+}
+
+.disassembly-empty {
+  padding: 20px;
+  text-align: center;
+  color: var(--text-secondary);
+}

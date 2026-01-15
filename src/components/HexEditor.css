@@ -1,0 +1,107 @@
+.hex-editor {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  font-family: "Consolas", "Monaco", "Courier New", monospace;
+}
+
+.hex-header {
+  display: flex;
+  padding: 8px 12px;
+  background-color: var(--bg-secondary);
+  border-bottom: 1px solid var(--border);
+  font-weight: 600;
+  font-size: 11px;
+  color: var(--text-secondary);
+}
+
+.hex-address {
+  width: 80px;
+  margin-right: 16px;
+}
+
+.hex-bytes-header {
+  flex: 1;
+  margin-right: 16px;
+  font-family: "Consolas", "Monaco", "Courier New", monospace;
+}
+
+.hex-ascii-header {
+  width: 150px;
+}
+
+.hex-content {
+  flex: 1;
+  overflow-y: auto;
+  padding: 4px 12px;
+}
+
+.hex-row {
+  display: flex;
+  padding: 2px 0;
+  line-height: 20px;
+  font-size: 13px;
+}
+
+.hex-row:hover {
+  background-color: var(--bg-tertiary);
+}
+
+.hex-bytes {
+  flex: 1;
+  display: flex;
+  gap: 8px;
+  margin-right: 16px;
+}
+
+.hex-byte {
+  cursor: pointer;
+  padding: 0 2px;
+  border-radius: 2px;
+}
+
+.hex-byte:hover {
+  background-color: var(--bg-tertiary);
+}
+
+.hex-byte.selected {
+  background-color: var(--selected);
+  color: white;
+}
+
+.hex-byte-input {
+  width: 24px;
+  background-color: var(--bg-tertiary);
+  color: var(--text-primary);
+  border: 1px solid var(--accent);
+  padding: 0 2px;
+  font-family: inherit;
+  font-size: inherit;
+  text-transform: uppercase;
+}
+
+.hex-ascii {
+  width: 150px;
+  display: flex;
+}
+
+.ascii-char {
+  cursor: pointer;
+  padding: 0 1px;
+}
+
+.ascii-char:hover {
+  background-color: var(--bg-tertiary);
+}
+
+.ascii-char.selected {
+  background-color: var(--selected);
+  color: white;
+}
+
+.hex-empty {
+  padding: 20px;
+  text-align: center;
+  color: var(--text-secondary);
+}
